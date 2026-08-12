@@ -1,0 +1,90 @@
+/* Configurações Globais de Acessibilidade */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000000; /* Preto */
+    color: #FFFFFF; /* Texto branco para alto contraste */
+    font-family: Arial, Helvetica, sans-serif; /* Fonte sem serifa para facilitar a leitura */
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #00122e; /* Azul Escuro */
+    border-bottom: 3px solid #1a365d;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #FFFFFF;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #cbd5e1;
+}
+
+/* Conteúdo Principal */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: #0a0a0a;
+    border: 1px solid #00122e;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #60a5fa; /* Azul claro para destacar títulos mantendo boa leitura */
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #00122e;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+/* Glossário */
+.glossario ul {
+    list-style-type: none;
+}
+
+.glossario li {
+    margin-bottom: 20px;
+    background-color: #00122e;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.glossario strong {
+    color: #93c5fd;
+    font-size: 1.1rem;
+}
+
+a {
+    color: #93c5fd;
+    text-decoration: underline;
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ffffff;
+}
